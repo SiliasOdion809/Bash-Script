@@ -1,0 +1,322 @@
+Tue Dec 16 09:05:33 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438336     1212040        5700     2542660     3557616
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+Tue Dec 16 09:05:59 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438328     1212040        5700     2542668     3557624
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+Tue Dec 16 09:06:04 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438124     1212240        5700     2542668     3557828
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+Tue Dec 16 09:06:05 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438072     1212292        5700     2542672     3557880
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+Tue Dec 16 09:06:08 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438320     1212040        5700     2542672     3557632
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+Tue Dec 16 09:13:16 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      434756     1215520        5700     2542756     3561196
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+Tue Dec 16 09:14:56 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      435220     1215036        5700     2542776     3560732
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+[?1049h[22;0;0t[1;38r(B[m[4l[?7h[?1h=[?25l[39;49m[?1006;1000h[39;49m(B[m[H[2J[2d  [36m  0[39m(B[0;1m[[90m[59X[2;66H0.0%[39m](B[m [36mTasks: (B[0;1m[36m38(B[0m[36m, (B[0;1m[32m94(B[0m[36m thr(B[0;1m[90m, 92 kthr(B[0m[36m; (B[0;1m[32m1(B[0m[36m running[3;3H  1[39m(B[0;1m[(B[0m[31m|||||||||||||||||||||||||||||||||||||||||||||||||||||||||100.0%[39m(B[0;1m](B[m [36mLoad average: [39m(B[0;1m0.00 [36m0.00 (B[0m[36m0.00 [4;3H  2[39m(B[0;1m[[90m[59X[4;66H0.0%[39m](B[m [36mUptime: (B[0;1m[36m1 day, 09:00:51[5;3H(B[0m[36m  3[39m(B[0;1m[[90m[59X[5;66H0.0%[39m][6;3H(B[0m[36mMem[39m(B[0;1m[(B[0m[32m||||[35m|(B[0;1m[34m|||(B[0m[33m||||||||||||||||||||||||||||||||||||||(B[0;1m[90m       245M/3.81G[39m][7;3H(B[0m[36mSwp[39m(B[0;1m[[90m[58X[7;65H0K/0K[39m][9;3H(B[0m[32m[42m[[30m[42mMain[32m[42m][39;49m(B[m [34m[44m[[30m[44mI/O[34m[44m][10d[30m[42m    PID USER       PRI  NI  VIRT   RES   SHR S [30m[46m CPU%▽[30m[42mMEM%   TIME+  Command[K[11;6H[30m[46m[1K 1 root        20   0 22628 12664  8440 S   0.0  0.3  0:11.59 /sbin/init[K[12;5H[39;49m(B[m306 (B[0;1m[90mroot       [39m(B[m 19 [31m -1 [36m66[39m(B[m708 [36m15[39m(B[m916 [36m15[39m(B[m020 (B[0;1m[90mS   0.0 [39m(B[m 0.4  0:02.57 /usr/lib/systemd/systemd-journald[13;5H344 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:05.97 /sbin/multipathd -d -s[14;5H348 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m29[39m(B[m928 [36m 7[39m(B[m900 [36m 4[39m(B[m444 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.53 /usr/lib/systemd/systemd-udevd[15;5H349 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[16;5H[39m(B[m350 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[17;5H[39m(B[m351 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[18;5H[39m(B[m352 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[19;5H[39m(B[m353 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:20.12 [32m/sbin/multipathd -d -s[20;5H[39m(B[m354 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[21;5H[39m(B[m579 [35msystemd-ne [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m18[39m(B[m712 [36m 8[39m(B[m576 [36m 7[39m(B[m552 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.21 /usr/lib/systemd/systemd-networkd[22;5H630 [35msystemd-re [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m21[39m(B[m756 [36m12[39m(B[m288 [36m 9[39m(B[m984 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.88 /usr/lib/systemd/systemd-resolved[23;5H649 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.42 /usr/lib/systemd/systemd-timesyncd[24;5H675 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.04 [32m/usr/lib/systemd/systemd-timesyncd[25;5H[39m(B[m699 [35mmessagebus [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m10[39m(B[m056 [36m 4[39m(B[m864 [36m 3[39m(B[m712 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:02.00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-act[26;5H707 (B[0;1m[90mpolkitd    [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 301M  7[39m(B[m296 [36m 6[39m(B[m528 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.05 /usr/lib/polkit-1/polkitd --no-debug[27;5H715 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[32m1[36m949M 38[39m(B[m668 [36m24[39m(B[m320 (B[0;1m[90mS   0.0 [39m(B[m 1.0  0:00.75 /usr/lib/snapd/snapd[28;5H720 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m17[39m(B[m956 [36m 7[39m(B[m552 [36m 6[39m(B[m656 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.68 /usr/lib/systemd/systemd-logind[29;5H721 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.32 /usr/libexec/udisks2/udisksd[30;5H735 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:04.16 [32m/usr/libexec/udisks2/udisksd[31;5H[39m(B[m737 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.07 [32m/usr/libexec/udisks2/udisksd[32;5H[39m(B[m740 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.21 [32m/usr/libexec/udisks2/udisksd[33;5H[39m(B[m748 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.04 /usr/sbin/rsyslogd -n -iNONE[34;5H755 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 107M 21[39m(B[m760 [36m12[39m(B[m672 (B[0;1m[90mS   0.0 [39m(B[m 0.5  0:00.08 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown[35;5H766 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.23 [32m/usr/sbin/rsyslogd -n -iNONE[36;5H[39m(B[m767 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.00 [32m/usr/sbin/rsyslogd -n -iNONE[37;5H[39m(B[m768 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.21 [32m/usr/sbin/rsyslogd -n -iNONE[38d[39m(B[mF1[30m[46mHelp  [39;49m(B[mF2[30m[46mSetup [39;49m(B[mF3[30m[46mSearch[39;49m(B[mF4[30m[46mFilter[39;49m(B[mF5[30m[46mTree  [39;49m(B[mF6[30m[46mSortBy[39;49m(B[mF7[30m[46mNice -[39;49m(B[mF8[30m[46mNice +[39;49m(B[mF9[30m[46mKill  [39;49m(B[mF10[30m[46mQuit[K  [39;49m(B[m[11;37r[11;1HM[1;38r[3;8H(B[0;1m[90m[58X[3;66H0.7%[4;94H[36m2[5;7H(B[0m[32m|[5;68H(B[0;1m[90m7[11d(B[0m[30m[46m  36671 user01      20   0  8256  4096  3072 R   1.3  0.1  0:00.04 htop[K[12;6H[39;49m(B[m[1K 1 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m22[39m(B[m628 [36m12[39m(B[m664 [36m 8[39m(B[m440 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:11.59 /sbin/init[K[38;82H[12;37r[12;1HM[1;38r[4;94H(B[0;1m[36m4[5;7H[90m [5;68H0[11;3H(B[0m[30m[46m 3877[11;28H16388  6296  4736 S[11;57H2  0:58.63 sshd: user01@pts/0[12;3H[39;49m(B[m36671 user01[21G20 (B[0;1m[90m  0 (B[0m[36m 8[39m(B[m256 [36m 4[39m(B[m096 [36m 3[39m(B[m072 [32mR [39m(B[m  0.7  0.1  0:00.05 htop[38;82H[13;37r[37;1H
+[1;38r[3;7H[32m|[4;94H(B[0;1m[36m5[11;4H(B[0m[30m[46m   1 root  [11;28H22628 12664  8440 S   0.7  0.3  0:11.60 /sbin/init[K[12;66H[39;49m(B[m6[37;5H767 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.00 [32m/usr/sbin/rsyslogd -n -iNONE[38;82H[39m(B[m[3;7H[31m|[4;94H(B[0;1m[36m7[11;3H(B[0m[30m[46m36671 user01[11;28H 8256  4096  3072 R[11;57H1  0:00.07 htop[K[12;3H[39;49m(B[m    1 (B[0;1m[90mroot       [12;28H(B[0m[36m22[39m(B[m628 [36m12[39m(B[m664 [36m 8[39m(B[m440 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:11.60 /sbin/init[38;82H[3;7H[32m|[31m|[3;66H(B[0;1m[90m1.3[4;94H[36m8[11;50H(B[0m[30m[46m1.3[11;66H9[38;82H[39;49m(B[m[11;37r[37;1H
+[1;38r[3;7H[31m|(B[0;1m[90m [3;66H0.7[4;91H[36m1:00[11;6H(B[0m[30m[46m[1K 1 root        20   0 22628 12664  8440 S   0.0  0.3  0:11.60 /sbin/init[K[37;5H[39;49m(B[m768 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.21 [32m/usr/sbin/rsyslogd -n -iNONE[38;82H[39m(B[m[11;37r[11;1HM[1;38r[2;7H[31m|[2;68H(B[0;1m[90m7[4;94H[36m1[11d(B[0m[30m[46m  36671 user01      20   0  8256  4096  3072 R   0.7  0.1  0:00.10 htop[K[12;6H[39;49m(B[m[1K 1 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m22[39m(B[m628 [36m12[39m(B[m664 [36m 8[39m(B[m440 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:11.60 /sbin/init[K[38;82H[2;7H(B[0;1m[90m [2;68H0[2;100H[32m2[4;94H[36m3[11;50H(B[0m[30m[46m1.3[11;66H2[38;82H[39;49m(B[m[2;100H(B[0;1m[32m1[3;7H(B[0m[32m|[31m|[3;66H(B[0;1m[90m1.3[4;94H[36m4[11;50H(B[0m[30m[46m0.7[11;66H3[38;82H[39;49m(B[m[J[?12l[?25h[?1006;1000l[38;1H[?1049l[23;0;0t[?1l>Tue Dec 16 09:48:42 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      441828     1206212        5708     2545012     3554124
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+[?1049h[22;0;0t[1;38r(B[m[4l[?7h[?1h=[?25l[39;49m[?1006;1000h[39;49m(B[m[H[2J[2d  [36m  0[39m(B[0;1m[[90m[59X[2;66H0.0%[39m](B[m [36mTasks: (B[0;1m[36m38(B[0m[36m, (B[0;1m[32m94(B[0m[36m thr(B[0;1m[90m, 92 kthr(B[0m[36m; (B[0;1m[32m1(B[0m[36m running[3;3H  1[39m(B[0;1m[(B[0m[31m|||||||||||||||||||||||||||||||||||||||||||||||||||||||||100.0%[39m(B[0;1m](B[m [36mLoad average: [39m(B[0;1m0.00 [36m0.00 (B[0m[36m0.00 [4;3H  2[39m(B[0;1m[[90m[59X[4;66H0.0%[39m](B[m [36mUptime: (B[0;1m[36m1 day, 09:01:38[5;3H(B[0m[36m  3[39m(B[0;1m[[90m[59X[5;66H0.0%[39m][6;3H(B[0m[36mMem[39m(B[0;1m[(B[0m[32m||||[35m|(B[0;1m[34m|||(B[0m[33m||||||||||||||||||||||||||||||||||||||(B[0;1m[90m       245M/3.81G[39m][7;3H(B[0m[36mSwp[39m(B[0;1m[[90m[58X[7;65H0K/0K[39m][9;3H(B[0m[32m[42m[[30m[42mMain[32m[42m][39;49m(B[m [34m[44m[[30m[44mI/O[34m[44m][10d[30m[42m    PID USER       PRI  NI  VIRT   RES   SHR S [30m[46m CPU%▽[30m[42mMEM%   TIME+  Command[K[11d[30m[46m  36678 user01      20   0  8228  4096  3072 R  80.0  0.1  0:00.03 htop[K[12;7H[39;49m(B[m1 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m22[39m(B[m628 [36m12[39m(B[m664 [36m 8[39m(B[m440 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:11.61 /sbin/init[13;5H306 (B[0;1m[90mroot       [39m(B[m 19 [31m -1 [36m66[39m(B[m708 [36m15[39m(B[m916 [36m15[39m(B[m020 (B[0;1m[90mS   0.0 [39m(B[m 0.4  0:02.57 /usr/lib/systemd/systemd-journald[14;5H344 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:05.97 /sbin/multipathd -d -s[15;5H348 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m29[39m(B[m928 [36m 7[39m(B[m900 [36m 4[39m(B[m444 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.53 /usr/lib/systemd/systemd-udevd[16;5H349 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[17;5H[39m(B[m350 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[18;5H[39m(B[m351 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[19;5H[39m(B[m352 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[20;5H[39m(B[m353 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:20.12 [32m/sbin/multipathd -d -s[21;5H[39m(B[m354 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[22;5H[39m(B[m579 [35msystemd-ne [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m18[39m(B[m712 [36m 8[39m(B[m576 [36m 7[39m(B[m552 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.21 /usr/lib/systemd/systemd-networkd[23;5H630 [35msystemd-re [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m21[39m(B[m756 [36m12[39m(B[m288 [36m 9[39m(B[m984 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.88 /usr/lib/systemd/systemd-resolved[24;5H649 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.42 /usr/lib/systemd/systemd-timesyncd[25;5H675 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.04 [32m/usr/lib/systemd/systemd-timesyncd[26;5H[39m(B[m699 [35mmessagebus [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m10[39m(B[m056 [36m 4[39m(B[m864 [36m 3[39m(B[m712 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:02.00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-act[27;5H707 (B[0;1m[90mpolkitd    [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 301M  7[39m(B[m296 [36m 6[39m(B[m528 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.05 /usr/lib/polkit-1/polkitd --no-debug[28;5H715 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[32m1[36m949M 38[39m(B[m668 [36m24[39m(B[m320 (B[0;1m[90mS   0.0 [39m(B[m 1.0  0:00.75 /usr/lib/snapd/snapd[29;5H720 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m17[39m(B[m956 [36m 7[39m(B[m552 [36m 6[39m(B[m656 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.68 /usr/lib/systemd/systemd-logind[30;5H721 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.32 /usr/libexec/udisks2/udisksd[31;5H735 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:04.16 [32m/usr/libexec/udisks2/udisksd[32;5H[39m(B[m737 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.07 [32m/usr/libexec/udisks2/udisksd[33;5H[39m(B[m740 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.21 [32m/usr/libexec/udisks2/udisksd[34;5H[39m(B[m748 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.04 /usr/sbin/rsyslogd -n -iNONE[35;5H755 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 107M 21[39m(B[m760 [36m12[39m(B[m672 (B[0;1m[90mS   0.0 [39m(B[m 0.5  0:00.08 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown[36;5H766 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.23 [32m/usr/sbin/rsyslogd -n -iNONE[37;5H[39m(B[m767 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.00 [32m/usr/sbin/rsyslogd -n -iNONE[38d[39m(B[mF1[30m[46mHelp  [39;49m(B[mF2[30m[46mSetup [39;49m(B[mF3[30m[46mSearch[39;49m(B[mF4[30m[46mFilter[39;49m(B[mF5[30m[46mTree  [39;49m(B[mF6[30m[46mSortBy[39;49m(B[mF7[30m[46mNice -[39;49m(B[mF8[30m[46mNice +[39;49m(B[mF9[30m[46mKill  [39;49m(B[mF10[30m[46mQuit[K  [39;49m(B[m[2;7H[31m|[2;68H(B[0;1m[90m7[3;7H[59X[3;66H0.0%[4;93H[36m40[11;31H(B[0m[30m[46m56[11;49H 0.7[11;66H4[38;82H[39;49m(B[m[12;37r[12;1HM[1;38r[2;7H(B[0;1m[90m [2;68H0[3;7H(B[0m[31m|[3;68H(B[0;1m[90m7[4;7H(B[0m[31m|[4;68H(B[0;1m[90m7[4;94H[36m1[11;3H(B[0m[30m[46m 3877[11;28H16388  6296  4736 S[11;57H2  0:58.84 sshd: user01@pts/0[12;3H[39;49m(B[m36678 user01[21G20 (B[0;1m[90m  0 (B[0m[36m 8[39m(B[m256 [36m 4[39m(B[m096 [36m 3[39m(B[m072 [32mR [39m(B[m  0.7  0.1  0:00.05 htop[38;82H[12;37r[37;1H
+[1;38r[3;7H[32m|[31m|[3;66H(B[0;1m[90m1.3[4;7H [4;68H0[4;94H[36m3[11;3H(B[0m[30m[46m36678[11;28H 8256  4096  3072 R   1.3  0.1  0:00.07 htop[K[37;5H[39;49m(B[m767 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.00 [32m/usr/sbin/rsyslogd -n -iNONE[38;82H[39m(B[m[3;7H[31m|(B[0;1m[90m [3;66H0.7[4;94H[36m4[11;50H(B[0m[30m[46m0.7[11;66H8[38;82H[39;49m(B[m[11;37r[37;1H
+[1;38r[4;94H(B[0;1m[36m6[11;6H(B[0m[30m[46m[1K 1 root        20   0 22628 12664  8440 S   0.0  0.3  0:11.61 /sbin/init[K[37;5H[39;49m(B[m768 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.21 [32m/usr/sbin/rsyslogd -n -iNONE[38;82H[39m(B[m[11;37r[11;1H[2T[1;38r[3;7H[32m|[31m|[3;66H(B[0;1m[90m1.3[4;94H[36m7[11d(B[0m[30m[46m  36678 user01      20   0  8256  4096  3072 R   1.3  0.1  0:00.10 htop[K[12;3H[39;49m(B[m26996 (B[0;1m[90mfwupd-refr [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 434M 27[39m(B[m136 [36m15[39m(B[m872 (B[0;1m[90mS [39m(B[m  0.7  0.7  0:01.40 [32m/usr/bin/fwupdmgr refresh[13;6H[39m(B[m[1K 1 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m22[39m(B[m628 [36m12[39m(B[m664 [36m 8[39m(B[m440 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:11.61 /sbin/init[K[38;82H[12;37r[37;1H
+[1;38r[3;7H[31m|(B[0;1m[90m [3;66H0.7[4;94H[36m9[5;7H(B[0m[32m|[5;68H(B[0;1m[90m7[11;50H(B[0m[30m[46m0.7[11;66H1[37;5H[39;49m(B[m767 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.00 [32m/usr/sbin/rsyslogd -n -iNONE[38;82H[39m(B[m[2;100H(B[0;1m[32m2[4;93H[36m50[5;7H[90m [5;68H0[11;66H(B[0m[30m[46m2[38;82H[39;49m(B[m[2;100H(B[0;1m[32m1[4;94H[36m2[11;66H(B[0m[30m[46m3[38;82H[39;49m(B[m[2;7H[31m|[2;68H(B[0;1m[90m7[4;94H[36m3[11;50H(B[0m[30m[46m1.3[11;66H5[38;82H[39;49m(B[m[3;7H(B[0;1m[90m [3;68H0[4;94H[36m5[11;50H(B[0m[30m[46m0.7[11;66H6[38;82H[39;49m(B[m[2;7H[32m|[31m|[2;66H(B[0;1m[90m1.6[4;94H[36m7[11;52H(B[0m[30m[46m5[11;66H7[38;82H[39;49m(B[m[2;68H(B[0;1m[90m1[2;100H[32m2[3;7H(B[0m[32m|[3;68H(B[0;1m[90m5[4;94H[36m8[11;52H(B[0m[30m[46m6[11;66H8[38;82H[39;49m(B[m[2;7H(B[0;1m[90m  [2;66H0.0[2;100H[32m1[3;7H[90m [3;68H0[4;91H[36m2:00[5;7H(B[0m[31m|[5;68H(B[0;1m[90m7[11;52H(B[0m[30m[46m7[11;66H9[38;82H[39;49m(B[m[2;7H[32m|[31m|[2;66H(B[0;1m[90m1.3[4;94H[36m1[5;7H[90m [5;68H0[11;65H(B[0m[30m[46m20[12;48H[39;49m(B[m  0.7 [12;66H2[31;48H  0.7 [31;66H7[38;82H[2;7H[31m|(B[0;1m[90m [2;66H0.7[4;94H[36m3[11;66H(B[0m[30m[46m1[12;48H(B[0;1m[90m  0.0 [31;48H  0.0 [38;82H[39m(B[m[4;7H[32m|[4;68H(B[0;1m[90m7[4;94H[36m4[11;66H(B[0m[30m[46m2[38;82H[39;49m(B[m[4;7H(B[0;1m[90m [4;68H0[4;94H[36m6[11;66H(B[0m[30m[46m3[38;82H[39;49m(B[m[H[36mTrace of process 36678 - htop[K[2d[30m[42m[K[3d[39;49m(B[m[K[4d[K[5d[K[6d[K[7d[K[9d[K[10d[K[11d[K[12d[K[13d[K[14d[K[15d[K[16d[K[17d[K[18d[K[19d[K[20d[K[21d[K[22d[K[23d[K[24d[K[25d[K[26d[K[27d[K[28d[K[29d[K[30d[K[31d[K[32d[K[33d[K[34d[K[35d[K[36d[K[37d[K[38dF3[30m[46mSearch [39;49m(B[mF4[30m[46mFilter [39;49m(B[mF8[30m[46mAutoScroll [39;49m(B[mF9[30m[46mStop Tracing   [39;49m(B[mEsc[30m[46mDone[K   [39;49m(B[m[3d[30m[46mstrace: attach: ptrace(PTRACE_SEIZE, 36678): Operation not permitted[K[38;59H[39;49m(B[m[H[2J[2d  [36m  0[39m(B[0;1m[(B[0m[32m|[31m|(B[0;1m[90m[57X[2;66H0.1%[39m](B[m [36mTasks: (B[0;1m[36m38(B[0m[36m, (B[0;1m[32m94(B[0m[36m thr(B[0;1m[90m, 94 kthr(B[0m[36m; (B[0;1m[32m1(B[0m[36m running[3;3H  1[39m(B[0;1m[(B[0m[32m||||||||||||||||||||||||||||||||||||||||||||||||||||||||||[31m95.9(B[0;1m[90m%[39m](B[m [36mLoad average: [39m(B[0;1m0.60 [36m0.17 (B[0m[36m0.06 [4;3H  2[39m(B[0;1m[(B[0m[31m|(B[0;1m[90m[58X[4;66H0.0%[39m](B[m [36mUptime: (B[0;1m[36m1 day, 09:03:01[5;3H(B[0m[36m  3[39m(B[0;1m[(B[0m[31m|(B[0;1m[90m[58X[5;66H0.0%[39m][6;3H(B[0m[36mMem[39m(B[0;1m[(B[0m[32m||||[35m|(B[0;1m[34m|||(B[0m[33m||||||||||||||||||||||||||||||||||||||(B[0;1m[90m       245M/3.81G[39m][7;3H(B[0m[36mSwp[39m(B[0;1m[[90m[58X[7;65H0K/0K[39m][9;3H(B[0m[32m[42m[[30m[42mMain[32m[42m][39;49m(B[m [34m[44m[[30m[44mI/O[34m[44m][10d[30m[42m    PID USER       PRI  NI  VIRT   RES   SHR S [30m[46m CPU%▽[30m[42mMEM%   TIME+  Command[K[11d[30m[46m  36678 user01      20   0  8256  4096  3072 R  96.0  0.1  0:52.66 htop[K[12;4H[39;49m(B[m3877 user01[21G20 (B[0;1m[90m  0 (B[0m[36m16[39m(B[m388 [36m 6[39m(B[m296 [36m 4[39m(B[m736 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:58.87 sshd: user01@pts/0[13;5H306 (B[0;1m[90mroot       [39m(B[m 19 [31m -1 [36m66[39m(B[m708 [36m15[39m(B[m916 [36m15[39m(B[m020 (B[0;1m[90mS   0.0 [39m(B[m 0.4  0:02.58 /usr/lib/systemd/systemd-journald[14;7H1 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m22[39m(B[m628 [36m12[39m(B[m664 [36m 8[39m(B[m440 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:11.62 /sbin/init[15;5H344 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:05.97 /sbin/multipathd -d -s[16;5H348 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m29[39m(B[m928 [36m 7[39m(B[m900 [36m 4[39m(B[m444 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.53 /usr/lib/systemd/systemd-udevd[17;5H349 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[18;5H[39m(B[m350 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[19;5H[39m(B[m351 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[20;5H[39m(B[m352 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[21;5H[39m(B[m353 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:20.12 [32m/sbin/multipathd -d -s[22;5H[39m(B[m354 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[23;5H[39m(B[m579 [35msystemd-ne [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m18[39m(B[m712 [36m 8[39m(B[m576 [36m 7[39m(B[m552 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.21 /usr/lib/systemd/systemd-networkd[24;5H630 [35msystemd-re [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m21[39m(B[m756 [36m12[39m(B[m288 [36m 9[39m(B[m984 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.88 /usr/lib/systemd/systemd-resolved[25;5H649 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.42 /usr/lib/systemd/systemd-timesyncd[26;5H675 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.04 [32m/usr/lib/systemd/systemd-timesyncd[27;5H[39m(B[m699 [35mmessagebus [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m10[39m(B[m056 [36m 4[39m(B[m864 [36m 3[39m(B[m712 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:02.00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-act[28;5H707 (B[0;1m[90mpolkitd    [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 301M  7[39m(B[m296 [36m 6[39m(B[m528 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.05 /usr/lib/polkit-1/polkitd --no-debug[29;5H715 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[32m1[36m949M 38[39m(B[m668 [36m24[39m(B[m320 (B[0;1m[90mS   0.0 [39m(B[m 1.0  0:00.75 /usr/lib/snapd/snapd[30;5H720 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m17[39m(B[m956 [36m 7[39m(B[m552 [36m 6[39m(B[m656 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.68 /usr/lib/systemd/systemd-logind[31;5H721 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.32 /usr/libexec/udisks2/udisksd[32;5H735 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:04.17 [32m/usr/libexec/udisks2/udisksd[33;5H[39m(B[m737 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.07 [32m/usr/libexec/udisks2/udisksd[34;5H[39m(B[m740 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.21 [32m/usr/libexec/udisks2/udisksd[35;5H[39m(B[m748 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.04 /usr/sbin/rsyslogd -n -iNONE[36;5H755 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 107M 21[39m(B[m760 [36m12[39m(B[m672 (B[0;1m[90mS   0.0 [39m(B[m 0.5  0:00.08 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown[37;5H766 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.23 [32m/usr/sbin/rsyslogd -n -iNONE[38d[39m(B[mF1[30m[46mHelp  [39;49m(B[mF2[30m[46mSetup [39;49m(B[mF3[30m[46mSearch[39;49m(B[mF4[30m[46mFilter[39;49m(B[mF5[30m[46mTree  [39;49m(B[mF6[30m[46mSortBy[39;49m(B[mF7[30m[46mNice -[39;49m(B[mF8[30m[46mNice +[39;49m(B[mF9[30m[46mKill  [39;49m(B[mF10[30m[46mQuit[K  [39;49m(B[m[J[?12l[?25h[?1006;1000l[38;1H[?1049l[23;0;0t[?1l>Tue Dec 16 09:50:37 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      442284     1204060        5708     2546696     3553668
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+[?1049h[22;0;0t[1;38r(B[m[4l[?7h[?1h=[?25l[39;49m[?1006;1000h[39;49m(B[m[H[2J[2d  [36m  0[39m(B[0;1m[[90m[59X[2;66H0.0%[39m](B[m [36mTasks: (B[0;1m[36m38(B[0m[36m, (B[0;1m[32m94(B[0m[36m thr(B[0;1m[90m, 94 kthr(B[0m[36m; (B[0;1m[32m1(B[0m[36m running[3;3H  1[39m(B[0;1m[[90m[59X[3;66H0.0%[39m](B[m [36mLoad average: [39m(B[0;1m0.36 [36m0.15 (B[0m[36m0.06 [4;3H  2[39m(B[0;1m[(B[0m[31m|||||||||||||||||||||||||||||||||||||||||||||||||||||||||100.0%[39m(B[0;1m](B[m [36mUptime: (B[0;1m[36m1 day, 09:03:32[5;3H(B[0m[36m  3[39m(B[0;1m[[90m[59X[5;66H0.0%[39m][6;3H(B[0m[36mMem[39m(B[0;1m[(B[0m[32m||||[35m|(B[0;1m[34m|||(B[0m[33m||||||||||||||||||||||||||||||||||||||(B[0;1m[90m       244M/3.81G[39m][7;3H(B[0m[36mSwp[39m(B[0;1m[[90m[58X[7;65H0K/0K[39m][9;3H(B[0m[32m[42m[[30m[42mMain[32m[42m][39;49m(B[m [34m[44m[[30m[44mI/O[34m[44m][10d[30m[42m    PID USER       PRI  NI  VIRT   RES   SHR S [30m[46m CPU%▽[30m[42mMEM%   TIME+  Command[K[11;6H[30m[46m[1K 1 root        20   0 22628 12664  8440 S   0.0  0.3  0:11.64 /sbin/init[K[12;5H[39;49m(B[m306 (B[0;1m[90mroot       [39m(B[m 19 [31m -1 [36m66[39m(B[m708 [36m15[39m(B[m916 [36m15[39m(B[m020 (B[0;1m[90mS   0.0 [39m(B[m 0.4  0:02.58 /usr/lib/systemd/systemd-journald[13;5H344 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:05.97 /sbin/multipathd -d -s[14;5H348 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m29[39m(B[m928 [36m 7[39m(B[m900 [36m 4[39m(B[m444 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.53 /usr/lib/systemd/systemd-udevd[15;5H349 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[16;5H[39m(B[m350 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[17;5H[39m(B[m351 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[18;5H[39m(B[m352 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[19;5H[39m(B[m353 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:20.14 [32m/sbin/multipathd -d -s[20;5H[39m(B[m354 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[21;5H[39m(B[m579 [35msystemd-ne [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m18[39m(B[m712 [36m 8[39m(B[m576 [36m 7[39m(B[m552 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.21 /usr/lib/systemd/systemd-networkd[22;5H630 [35msystemd-re [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m21[39m(B[m756 [36m12[39m(B[m288 [36m 9[39m(B[m984 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.88 /usr/lib/systemd/systemd-resolved[23;5H649 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.42 /usr/lib/systemd/systemd-timesyncd[24;5H675 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.04 [32m/usr/lib/systemd/systemd-timesyncd[25;5H[39m(B[m699 [35mmessagebus [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m10[39m(B[m056 [36m 4[39m(B[m864 [36m 3[39m(B[m712 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:02.00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-act[26;5H707 (B[0;1m[90mpolkitd    [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 301M  7[39m(B[m296 [36m 6[39m(B[m528 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.05 /usr/lib/polkit-1/polkitd --no-debug[27;5H715 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[32m1[36m949M 38[39m(B[m668 [36m24[39m(B[m320 (B[0;1m[90mS   0.0 [39m(B[m 1.0  0:00.75 /usr/lib/snapd/snapd[28;5H720 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m17[39m(B[m956 [36m 7[39m(B[m552 [36m 6[39m(B[m656 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.68 /usr/lib/systemd/systemd-logind[29;5H721 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.32 /usr/libexec/udisks2/udisksd[30;5H735 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:04.17 [32m/usr/libexec/udisks2/udisksd[31;5H[39m(B[m737 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.07 [32m/usr/libexec/udisks2/udisksd[32;5H[39m(B[m740 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.21 [32m/usr/libexec/udisks2/udisksd[33;5H[39m(B[m748 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.04 /usr/sbin/rsyslogd -n -iNONE[34;5H755 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 107M 21[39m(B[m760 [36m12[39m(B[m672 (B[0;1m[90mS   0.0 [39m(B[m 0.5  0:00.08 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown[35;5H766 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.23 [32m/usr/sbin/rsyslogd -n -iNONE[36;5H[39m(B[m767 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.00 [32m/usr/sbin/rsyslogd -n -iNONE[37;5H[39m(B[m768 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.21 [32m/usr/sbin/rsyslogd -n -iNONE[38d[39m(B[mF1[30m[46mHelp  [39;49m(B[mF2[30m[46mSetup [39;49m(B[mF3[30m[46mSearch[39;49m(B[mF4[30m[46mFilter[39;49m(B[mF5[30m[46mTree  [39;49m(B[mF6[30m[46mSortBy[39;49m(B[mF7[30m[46mNice -[39;49m(B[mF8[30m[46mNice +[39;49m(B[mF9[30m[46mKill  [39;49m(B[mF10[30m[46mQuit[K  [39;49m(B[m[3;7H[31m|[3;68H(B[0;1m[90m4[3;89H[39m3[4;8H[90m[58X[4;66H0.4%[4;94H[36m4[5;7H(B[0m[31m|[5;68H(B[0;1m[90m4[38;82H[39m(B[m[3;7H(B[0;1m[90m [3;68H0[4;7H [4;68H0[4;94H[36m6[5;7H(B[0m[32m|[31m|[5;66H(B[0;1m[90m1.3[38;82H[39m(B[m[J[?12l[?25h[?1006;1000l[38;1H[?1049l[23;0;0t[?1l>Tue Dec 16 09:51:13 AM UTC 2025
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      441100     1205228        5708     2546720     3554852
+Swap:              0           0           0
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      441936     1204216        5708     2546888     3554016
+Swap:              0           0           0
+Tue Dec 16 10:01:56 AM UTC 2025
+Welcome once again Silias Odion
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      439504     1206556        5708     2546984     3556448
+Swap:              0           0           0
+Tue Dec 16 10:09:51 AM UTC 2025
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      439636     1206400        5708     2547016     3556316
+Swap:              0           0           0
+Tue Dec 16 10:13:26 AM UTC 2025
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438180     1207832        5708     2547036     3557772
+Swap:              0           0           0
+Tue Dec 16 10:15:12 AM UTC 2025
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      440092     1205896        5708     2547052     3555860
+Swap:              0           0           0
+Tue Dec 16 10:18:39 AM UTC 2025
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+============================================
+user01
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      439908     1206080        5708     2547052     3556044
+Swap:              0           0           0
+Tue Dec 16 10:19:40 AM UTC 2025
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+============================================
+user01
+============================================
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+============================================
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+============================================
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      439024     1206892        5708     2547128     3556928
+Swap:              0           0           0
+============================================
+Tue Dec 16 10:23:13 AM UTC 2025
+============================================
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+============================================
+user01
+============================================
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+============================================
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+============================================
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      439940     1205944        5708     2547156     3556012
+Swap:              0           0           0
+============================================
+Tue Dec 16 10:25:01 AM UTC 2025
+============================================
+[?1049h[22;0;0t[1;38r(B[m[4l[?7h[?1h=[?25l[39;49m[?1006;1000h[39;49m(B[m[H[2J[2d  [36m  0[39m(B[0;1m[[90m[59X[2;66H0.0%[39m](B[m [36mTasks: (B[0;1m[36m38(B[0m[36m, (B[0;1m[32m94(B[0m[36m thr(B[0;1m[90m, 94 kthr(B[0m[36m; (B[0;1m[32m1(B[0m[36m running[3;3H  1[39m(B[0;1m[[90m[59X[3;66H0.0%[39m](B[m [36mLoad average: [39m(B[0;1m0.00 [36m0.00 (B[0m[36m0.00 [4;3H  2[39m(B[0;1m[[90m[59X[4;66H0.0%[39m](B[m [36mUptime: (B[0;1m[36m1 day, 09:37:25[5;3H(B[0m[36m  3[39m(B[0;1m[[90m[59X[5;66H0.0%[39m][6;3H(B[0m[36mMem[39m(B[0;1m[(B[0m[32m||||[35m|(B[0;1m[34m|||(B[0m[33m||||||||||||||||||||||||||||||||||||||(B[0;1m[90m       243M/3.81G[39m][7;3H(B[0m[36mSwp[39m(B[0;1m[[90m[58X[7;65H0K/0K[39m][9;3H(B[0m[32m[42m[[30m[42mMain[32m[42m][39;49m(B[m [34m[44m[[30m[44mI/O[34m[44m][10d[30m[42m    PID USER       PRI  NI  VIRT   RES   SHR S [30m[46m CPU%▽[30m[42mMEM%   TIME+  Command[K[11;6H[30m[46m[1K 1 root        20   0 22628 12664  8440 S   0.0  0.3  0:12.47 /sbin/init[K[12;5H[39;49m(B[m306 (B[0;1m[90mroot       [39m(B[m 19 [31m -1 [36m66[39m(B[m708 [36m15[39m(B[m916 [36m15[39m(B[m020 (B[0;1m[90mS   0.0 [39m(B[m 0.4  0:02.60 /usr/lib/systemd/systemd-journald[13;5H344 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:06.07 /sbin/multipathd -d -s[14;5H348 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m29[39m(B[m928 [36m 7[39m(B[m900 [36m 4[39m(B[m444 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.54 /usr/lib/systemd/systemd-udevd[15;5H349 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[16;5H[39m(B[m350 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[17;5H[39m(B[m351 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[18;5H[39m(B[m352 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[19;5H[39m(B[m353 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:20.43 [32m/sbin/multipathd -d -s[20;5H[39m(B[m354 (B[0;1m[90mroot       [39m(B[m RT (B[0;1m[90m  0 (B[0m[36m 283M 25[39m(B[m984 [36m 7[39m(B[m296 (B[0;1m[90mS   0.0 [39m(B[m 0.7  0:00.00 [32m/sbin/multipathd -d -s[21;5H[39m(B[m579 [35msystemd-ne [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m18[39m(B[m712 [36m 8[39m(B[m576 [36m 7[39m(B[m552 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.23 /usr/lib/systemd/systemd-networkd[22;5H630 [35msystemd-re [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m21[39m(B[m756 [36m12[39m(B[m288 [36m 9[39m(B[m984 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.88 /usr/lib/systemd/systemd-resolved[23;5H649 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:01.43 /usr/lib/systemd/systemd-timesyncd[24;5H675 [35msystemd-ti [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m90[39m(B[m760 [36m 6[39m(B[m912 [36m 6[39m(B[m016 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.04 [32m/usr/lib/systemd/systemd-timesyncd[25;5H[39m(B[m699 [35mmessagebus [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m10[39m(B[m056 [36m 4[39m(B[m864 [36m 3[39m(B[m712 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:02.00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-act[26;5H707 (B[0;1m[90mpolkitd    [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 301M  7[39m(B[m296 [36m 6[39m(B[m528 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.05 /usr/lib/polkit-1/polkitd --no-debug[27;5H715 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[32m1[36m949M 38[39m(B[m668 [36m24[39m(B[m320 (B[0;1m[90mS   0.0 [39m(B[m 1.0  0:00.75 /usr/lib/snapd/snapd[28;5H720 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m17[39m(B[m956 [36m 7[39m(B[m552 [36m 6[39m(B[m656 (B[0;1m[90mS   0.0 [39m(B[m 0.2  0:00.68 /usr/lib/systemd/systemd-logind[29;5H721 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.32 /usr/libexec/udisks2/udisksd[30;5H735 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:04.23 [32m/usr/libexec/udisks2/udisksd[31;5H[39m(B[m737 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.07 [32m/usr/libexec/udisks2/udisksd[32;5H[39m(B[m740 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 461M 12[39m(B[m416 [36m10[39m(B[m368 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:00.21 [32m/usr/libexec/udisks2/udisksd[33;5H[39m(B[m748 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.04 /usr/sbin/rsyslogd -n -iNONE[34;5H755 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 107M 21[39m(B[m760 [36m12[39m(B[m672 (B[0;1m[90mS   0.0 [39m(B[m 0.5  0:00.08 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown[35;5H766 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.23 [32m/usr/sbin/rsyslogd -n -iNONE[36;5H[39m(B[m767 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.00 [32m/usr/sbin/rsyslogd -n -iNONE[37;5H[39m(B[m768 (B[0;1m[90msyslog     [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m 217M  4[39m(B[m864 [36m 3[39m(B[m584 (B[0;1m[90mS   0.0 [39m(B[m 0.1  0:00.21 [32m/usr/sbin/rsyslogd -n -iNONE[38d[39m(B[mF1[30m[46mHelp  [39;49m(B[mF2[30m[46mSetup [39;49m(B[mF3[30m[46mSearch[39;49m(B[mF4[30m[46mFilter[39;49m(B[mF5[30m[46mTree  [39;49m(B[mF6[30m[46mSortBy[39;49m(B[mF7[30m[46mNice -[39;49m(B[mF8[30m[46mNice +[39;49m(B[mF9[30m[46mKill  [39;49m(B[mF10[30m[46mQuit[K  [39;49m(B[m[11;37r[11;1H[2T[1;38r[3;7H[31m|[3;68H(B[0;1m[90m7[4;7H(B[0m[31m|[4;68H(B[0;1m[90m7[4;94H[36m6[11d(B[0m[30m[46m   3877 user01      20   0 16388  6296  4736 S   0.7  0.2  1:08.33 sshd: user01@pts/0[K[12;3H[39;49m(B[m36845 user01[21G20 (B[0;1m[90m  0 (B[0m[36m 8[39m(B[m288 [36m 4[39m(B[m096 [36m 3[39m(B[m072 [32mR [39m(B[m  0.7  0.1  0:00.02 htop[13;6H[1K 1 (B[0;1m[90mroot       [39m(B[m 20 (B[0;1m[90m  0 (B[0m[36m22[39m(B[m628 [36m12[39m(B[m664 [36m 8[39m(B[m440 (B[0;1m[90mS   0.0 [39m(B[m 0.3  0:12.47 /sbin/init[K[38;82H[J[?12l[?25h[?1006;1000l[38;1H[?1049l[23;0;0t[?1l>============================================
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+============================================
+user01
+============================================
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+============================================
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+============================================
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      439672     1205696        5708     2547676     3556280
+Swap:              0           0           0
+============================================
+Tue Dec 16 10:27:43 AM UTC 2025
+============================================
+NAME                      MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+loop0                       7:0    0 50.3M  1 loop /snap/aws-cli/1787
+loop2                       7:2    0 68.9M  1 loop /snap/core22/2140
+loop3                       7:3    0 68.9M  1 loop /snap/core22/2164
+loop4                       7:4    0 71.9M  1 loop /snap/powershell/317
+loop5                       7:5    0 44.3M  1 loop /snap/snapd/25585
+loop6                       7:6    0 50.4M  1 loop /snap/aws-cli/1796
+sr0                        11:0    1 1024M  0 rom  
+vda                       253:0    0   10G  0 disk 
+├─vda1                    253:1    0  538M  0 part /boot/efi
+├─vda2                    253:2    0  1.8G  0 part /boot
+└─vda3                    253:3    0  7.7G  0 part 
+  └─ubuntu--vg-ubuntu--lv 252:0    0  7.7G  0 lvm  /
+============================================
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+============================================
+user01
+============================================
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+============================================
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+============================================
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438812     1206524        5708     2547704     3557140
+Swap:              0           0           0
+============================================
+Tue Dec 16 10:29:05 AM UTC 2025
+============================================
+NAME                      MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+loop0                       7:0    0 50.3M  1 loop /snap/aws-cli/1787
+loop2                       7:2    0 68.9M  1 loop /snap/core22/2140
+loop3                       7:3    0 68.9M  1 loop /snap/core22/2164
+loop4                       7:4    0 71.9M  1 loop /snap/powershell/317
+loop5                       7:5    0 44.3M  1 loop /snap/snapd/25585
+loop6                       7:6    0 50.4M  1 loop /snap/aws-cli/1796
+sr0                        11:0    1 1024M  0 rom  
+vda                       253:0    0   10G  0 disk 
+├─vda1                    253:1    0  538M  0 part /boot/efi
+├─vda2                    253:2    0  1.8G  0 part /boot
+└─vda3                    253:3    0  7.7G  0 part 
+  └─ubuntu--vg-ubuntu--lv 252:0    0  7.7G  0 lvm  /
+============================================
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
+============================================
+user01
+============================================
+Linux user01 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:16:38 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+============================================
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              391M  1.4M  389M   1% /run
+efivarfs                           256K   26K  231K  10% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv  7.6G  3.9G  3.3G  54% /
+tmpfs                              2.0G     0  2.0G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/vda2                          1.7G  191M  1.4G  12% /boot
+/dev/vda1                          537M  6.4M  531M   2% /boot/efi
+tmpfs                              391M   12K  391M   1% /run/user/1000
+============================================
+               total        used        free      shared  buff/cache   available
+Mem:         3995952      438936     1206380        5708     2547724     3557016
+Swap:              0           0           0
+============================================
+NAME                      MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+loop0                       7:0    0 50.3M  1 loop /snap/aws-cli/1787
+loop2                       7:2    0 68.9M  1 loop /snap/core22/2140
+loop3                       7:3    0 68.9M  1 loop /snap/core22/2164
+loop4                       7:4    0 71.9M  1 loop /snap/powershell/317
+loop5                       7:5    0 44.3M  1 loop /snap/snapd/25585
+loop6                       7:6    0 50.4M  1 loop /snap/aws-cli/1796
+sr0                        11:0    1 1024M  0 rom  
+vda                       253:0    0   10G  0 disk 
+├─vda1                    253:1    0  538M  0 part /boot/efi
+├─vda2                    253:2    0  1.8G  0 part /boot
+└─vda3                    253:3    0  7.7G  0 part 
+  └─ubuntu--vg-ubuntu--lv 252:0    0  7.7G  0 lvm  /
+============================================
+Tue Dec 16 10:30:34 AM UTC 2025
+============================================
+Welcome once again Silias Adodo
+--------------This is the Updated log_file--------------
